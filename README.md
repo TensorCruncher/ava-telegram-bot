@@ -24,7 +24,7 @@ Ava uses the following models from the mentioned inference providers:
 1) Text to Image (TTI): "black-forest-labs/FLUX.1-krea-dev"
 
 # Scope for Improvement
-Apart from tinkering with the graph of the agent, an ambitious direction can be to connect via MCP servers the bot to other apps, making Ava more of an assistant. 
+Apart from tinkering with the prompts and graph of the agent, an ambitious direction can be to connect via MCP servers the bot to other apps, making Ava more of an assistant. 
 
 Another possible direction is to make Ava an omnichannel bot. That is, you can continue the conversation from any device that you have Ava present on. 
 
