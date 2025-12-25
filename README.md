@@ -1,6 +1,6 @@
 # Ava: The Telegram Multimodal Agent with Memory 🤖 🧠 🌅 🗣️ ✍️
 
-**Note**: This repo was cloned from the [Neural Maze's](https://github.com/neural-maze/ava-whatsapp-agent-course) Ava the Whatsapp Agent Course repo. I have added functionality for telegram since whatsapp does not allow you to set up an account without a number solely for it and a registered business. Telegram's BotFather is much easier to work with. Go visit the link above for more detail on course.
+**Note**: This repo was cloned from the [Neural Maze's](https://github.com/neural-maze/ava-whatsapp-agent-course) Ava the Whatsapp Agent Course repo. I have added functionality for telegram since whatsapp does not allow you to set up an account without a number solely for it and a registered business. Telegram's BotFather is much easier to work with. Go visit the link above for more details on the course.
 
 # Introduction
 
